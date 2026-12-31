@@ -155,7 +155,7 @@ void run_dialog_duplicate_finder(GtkWidget *textview)
     gint total_duplicates = 0;
     gint num_unique_duplicates = 0;
     
-    dialog = gtk_dialog_new_with_buttons(_("duplicate Finder"),
+    dialog = gtk_dialog_new_with_buttons(_("Duplikate Finder"),
         GTK_WINDOW(gtk_widget_get_toplevel(textview)),
         GTK_DIALOG_DESTROY_WITH_PARENT,
         GTK_STOCK_CLOSE, GTK_RESPONSE_CLOSE,
@@ -167,7 +167,7 @@ void run_dialog_duplicate_finder(GtkWidget *textview)
     gtk_box_pack_start(GTK_BOX(GTK_DIALOG(dialog)->vbox), vbox, TRUE, TRUE, 0);
     
     if (duplicates == NULL) {
-        label_info = gtk_label_new(_("Keine duplicate gefunden."));
+        label_info = gtk_label_new(_("Keine Duplikate gefunden."));
         gtk_box_pack_start(GTK_BOX(vbox), label_info, FALSE, FALSE, 0);
     } else {
         for (current = duplicates; current != NULL; current = current->next) {
@@ -218,7 +218,7 @@ void run_dialog_duplicate_finder(GtkWidget *textview)
         
         hbox = gtk_hbutton_box_new();
         gtk_button_box_set_layout(GTK_BUTTON_BOX(hbox), GTK_BUTTONBOX_END);
-        button_remove = gtk_button_new_with_mnemonic(_("duplicate _entfernen"));
+        button_remove = gtk_button_new_with_mnemonic(_("Duplikate _entfernen"));
         gtk_box_pack_start(GTK_BOX(hbox), button_remove, FALSE, FALSE, 0);
         gtk_box_pack_start(GTK_BOX(vbox), hbox, FALSE, FALSE, 0);
         
