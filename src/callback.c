@@ -261,6 +261,11 @@ void on_search_jump_to(void)
 	run_dialog_jump_to(pub->mw->view);
 }
 
+void on_search_find_duplicates(void)
+{
+	run_dialog_duplicate_finder(pub->mw->view);
+}
+
 void on_option_font(void)
 {
 	change_text_font_by_selector(pub->mw->view);
@@ -312,7 +317,7 @@ void on_option_auto_indent(void)
 
 void on_help_about(void)
 {
-	const gchar *copyright = "Copyright \xc2\xa9 2004-2025 Tarot Osuji \xc2\xa9 Copyright \xc2\xa9 2026 Francesco Scarselli";
+	const gchar *copyright = "Copyright \xc2\xa9 2004-2010 Tarot Osuji";
 	const gchar *comments = _("GTK+ based simple text editor");
 	const gchar *authors[] = {
 		"Tarot Osuji <tarot@sdf.lonestar.org>",
